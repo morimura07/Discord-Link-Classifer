@@ -3,7 +3,7 @@
   "name": "Discord Server Links",
   "version": "1.0.0",
   "description": "Import Discord server signup links from a .txt file and copy them one by one.",
-  "permissions": ["clipboardWrite", "sidePanel"],
+  "permissions": ["clipboardWrite", "sidePanel", "https://discord.com/*"],
   "action": {
     "default_title": "Open Discord Server Links",
     "default_icon": {

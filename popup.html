@@ -27,6 +27,28 @@
 
     <div id="links-count" class="links-count hidden"></div>
 
+    <div id="category-filter-wrap" class="category-filter-wrap hidden">
+      <label for="category-filter" class="category-filter-label">Category:</label>
+      <select id="category-filter" class="category-filter" title="Filter links by classification">
+        <option value="all">All</option>
+        <option value="valid">Valid</option>
+        <option value="expired">Expired</option>
+        <option value="invalid">Invalid</option>
+        <option value="unknown">Unknown</option>
+      </select>
+    </div>
+
+    <div id="progress-bar" class="progress-bar hidden">
+      <div class="progress-bar-track">
+        <div id="progress-bar-fill" class="progress-bar-fill"></div>
+      </div>
+      <span id="progress-bar-text" class="progress-bar-text"></span>
+    </div>
+
+    <div id="remove-invalid-wrap" class="remove-invalid-wrap hidden">
+      <button type="button" class="remove-invalid-btn" id="remove-invalid-btn" title="Remove expired and invalid only; keeps valid and unknown. Syncs to .txt if open.">Remove expired & invalid</button>
+    </div>
+
     <div class="links-wrapper">
       <ul id="links-list" class="links-list"></ul>
     </div>

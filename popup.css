@@ -146,6 +146,117 @@ body {
   display: none;
 }
 
+.links-count--checking {
+  font-style: italic;
+  color: #6b8a6b;
+}
+
+/* ----- Category filter ----- */
+.category-filter-wrap {
+  flex-shrink: 0;
+  padding: 6px 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #e8f0e8;
+  border-bottom: 1px solid #c5d9c5;
+}
+
+.category-filter-wrap.hidden {
+  display: none;
+}
+
+.category-filter-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a6b4a;
+}
+
+.category-filter {
+  flex: 1;
+  min-width: 0;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #1a2e1a;
+  background: #fff;
+  border: 1px solid #9bc49b;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.category-filter:focus {
+  outline: none;
+  border-color: #22c55e;
+}
+
+/* ----- Progress bar ----- */
+.progress-bar {
+  flex-shrink: 0;
+  padding: 8px 18px;
+  background: #e0ede0;
+  border-bottom: 1px solid #c5d9c5;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.progress-bar.hidden {
+  display: none;
+}
+
+.progress-bar-track {
+  flex: 1;
+  height: 8px;
+  background: #c5d9c5;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  width: 0%;
+  background: #22c55e;
+  border-radius: 4px;
+  transition: width 0.2s;
+}
+
+.progress-bar-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: #4a6b4a;
+  min-width: 5em;
+}
+
+/* ----- Remove invalid ----- */
+.remove-invalid-wrap {
+  flex-shrink: 0;
+  padding: 6px 18px;
+  background: #fef3c7;
+  border-bottom: 1px solid #fcd34d;
+}
+
+.remove-invalid-wrap.hidden {
+  display: none;
+}
+
+.remove-invalid-btn {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #92400e;
+  background: #fde68a;
+  border: 1px solid #f59e0b;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.remove-invalid-btn:hover {
+  background: #fcd34d;
+  border-color: #d97706;
+}
+
 /* ----- Scrollable list ----- */
 .links-wrapper {
   flex: 1;
@@ -203,6 +314,56 @@ body {
 
 .link-row:last-child {
   margin-bottom: 0;
+}
+
+/* Status badge */
+.status-badge {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.status-badge--valid {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-badge--expired {
+  background: #ffedd5;
+  color: #c2410c;
+}
+
+.status-badge--invalid {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-badge--unknown {
+  background: #e5e7eb;
+  color: #6b7280;
+}
+
+.link-row--valid {
+  border-left: 3px solid #22c55e;
+}
+
+.link-row--expired {
+  border-left: 3px solid #ea580c;
+}
+
+.link-row--invalid {
+  border-left: 3px solid #dc2626;
+}
+
+.link-row--unknown {
+  border-left: 3px solid #9ca3af;
 }
 
 .link-row.copied {
