@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discord Server Links</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-text">
+        <h1>Discord Server Links</h1>
+        <p class="header-sub">Import .txt → click to copy</p>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="clear-btn" id="clear-btn" title="Clear all data and return to initial state">Clear</button>
+        <button type="button" class="import-btn" id="import-btn">
+          <span class="import-icon" aria-hidden="true"></span>
+          <span class="import-label">Import</span>
+        </button>
+      </div>
+      <input type="file" id="file-input" accept=".txt" hidden>
+    </header>
+
+    <div id="source-file" class="source-file hidden" title=""></div>
+
+    <div id="links-count" class="links-count hidden"></div>
+
+    <div class="links-wrapper">
+      <ul id="links-list" class="links-list"></ul>
+    </div>
+
+    <div id="empty-state" class="empty-state">
+      <div class="empty-icon" aria-hidden="true"></div>
+      <p class="empty-title">No links yet</p>
+      <p class="empty-desc">Import a .txt file with Discord invite links (e.g. discord.gg/xxxx) to get started.</p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
